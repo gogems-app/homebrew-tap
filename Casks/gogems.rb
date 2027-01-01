@@ -1,7 +1,7 @@
 cask "gogems" do
   # Format: "<APP_VERSION>,<BUILD_NUMBER>" (updated automatically on each notarized release)
-  version "1.0.0,1"
-  sha256 "REPLACE_WITH_NOTARIZED_DMG_SHA256_BEFORE_PUBLIC_RELEASE"
+  version "1.0.0,16"
+  sha256 "7da0702c490351957376b81f783b1d727ebd95c8af84a4404eb6382ef02e4258"
 
   url "https://dl.gogems.app/releases/#{version.csv.first}/#{version.csv.second}/Gogems-#{version.csv.first}-universal.dmg",
       verified: "dl.gogems.app/"
